@@ -1,0 +1,9 @@
+{
+  "name": "trollbox-panic-spacetimedb",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "dependencies": {
+    "spacetimedb": "latest"
+  }
+}
